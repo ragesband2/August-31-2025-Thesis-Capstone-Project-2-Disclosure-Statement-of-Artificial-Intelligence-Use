@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Disclosure Statement</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7fa;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 15px;
+        }
+        
+        .section-title {
+            color: #2980b9;
+            font-weight: bold;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f2f7ff;
+        }
+        
+        .clickable {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .clickable:hover {
+            transform: scale(1.02);
+            box-shadow: 0 2px 8px rgba(52, 152, 219, 0.3);
+        }
+        
+        /* Animation styles */
+        @keyframes colorShift {
+            0% { filter: hue-rotate(0deg); box-shadow: 0 0 10px rgba(255, 0, 150, 0.5); }
+            25% { filter: hue-rotate(90deg); box-shadow: 0 0 15px rgba(0, 255, 150, 0.5); }
+            50% { filter: hue-rotate(180deg); box-shadow: 0 0 20px rgba(150, 0, 255, 0.5); }
+            75% { filter: hue-rotate(270deg); box-shadow: 0 0 15px rgba(255, 150, 0, 0.5); }
+            100% { filter: hue-rotate(360deg); box-shadow: 0 0 10px rgba(255, 0, 150, 0.5); }
+        }
+        
+        .animate-color {
+            animation: colorShift 2s ease-in-out;
+        }
+        
+        /* Image modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.8);
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .modal-content {
+            max-width: 80%;
+            max-height: 80%;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+        
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .signature-section {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+        
+        .signature-line {
+            margin: 15px 0;
+            padding: 10px;
+            border-bottom: 1px dashed #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Disclosure Statement of Artificial Intelligence Use</h1>
+        
+        <p><strong>"Title of the Study"</strong></p>
+        <p>This research project incorporates Artificial Intelligence (AI) tools and technologies in the following areas. The use of AI is disclosed in accordance with ethical research practices to ensure transparency and maintain data integrity.</p>
+        
+        <!-- Data Collection Section -->
+        <div class="section-title">Data Collection:</div>
+        <table>
+            <tr>
+                <th>Name the AI tools and/or applications used:</th>
+                <td class="clickable" data-text="AI tools for data collection">__________________________</td>
+            </tr>
+            <tr>
+                <th>Specific use:</th>
+                <td class="clickable" data-text="AI-powered tools for formulating interview guides and survey questions">AI-powered tools or applications were used to formulate interview guide questions and/or survey questions.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="AI-powered tools for survey distribution">AI-powered tools or software were used for survey distribution.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="AI-based applications for qualitative data gathering">AI-based applications assisted in gathering qualitative data (e.g., interviews, focus groups).</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="Automated web scraping for secondary data collection">Automated web scraping techniques were employed to collect secondary data.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="Other AI data collection methods">Other (please specify): ___________________</td>
+            </tr>
+        </table>
+        
+        <!-- Data Analysis Section -->
+        <div class="section-title">Data Analysis:</div>
+        <table>
+            <tr>
+                <th>Name the AI tools and/or applications used:</th>
+                <td class="clickable" data-text="AI tools for data analysis">__________________________</td>
+            </tr>
+            <tr>
+                <th>Specific use:</th>
+                <td class="clickable" data-text="AI tools for developing concepts, codes, and indicators matrix">AI tools or applications were used to develop the concepts, codes, and indicators matrix.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="AI-assisted statistical software for quantitative analysis">AI-assisted statistical software was used for quantitative data analysis.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="AI tools for coding and categorizing qualitative data">AI tools were used for coding and categorizing qualitative data (e.g., natural language processing).</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="Machine learning algorithms for modeling and prediction">Machine learning algorithms were applied to model or predict trends.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="AI-assisted sentiment analysis on social media data">AI-assisted sentiment analysis was conducted on qualitative text data from social media.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="Other AI data analysis methods">Other (please specify): ___________________</td>
+            </tr>
+        </table>
+        
+        <!-- Data Interpretation Section -->
+        <div class="section-title">Data Interpretation:</div>
+        <table>
+            <tr>
+                <th>Name the AI tools and/or applications used:</th>
+                <td class="clickable" data-text="AI tools for data interpretation">__________________________</td>
+            </tr>
+            <tr>
+                <th>Specific use:</th>
+                <td class="clickable" data-text="AI-generated visualizations for interpreting data findings">AI-generated visualizations, graphs, or charts were used to interpret data findings.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="AI-supported thematic analysis for identifying patterns">AI-supported thematic analysis was utilized as the researcher’s support to identify patterns or themes in qualitative data.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="Predictive models influencing research conclusions">Predictive models created with AI tools influenced research conclusions.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="Other AI data interpretation methods">Other (please specify): ___________________</td>
+            </tr>
+        </table>
+        
+        <!-- Writing and Reporting Section -->
+        <div class="section-title">Writing and Reporting:</div>
+        <table>
+            <tr>
+                <th>Name the AI tools and/or applications used:</th>
+                <td class="clickable" data-text="AI tools for writing and reporting">__________________________</td>
+            </tr>
+            <tr>
+                <th>Specific use:</th>
+                <td class="clickable" data-text="AI-assisted writing tools for enhancing sentence clarity">AI-assisted writing tools (e.g., grammar checkers, content generators, etc.) were used to enhance sentence clarity or readability.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="AI-generated automated summaries and abstracts">AI was used to generate automated summaries or abstracts.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="AI-supported reference management software">AI-supported reference management software was employed for citations.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="Other AI writing and reporting methods">Other (please specify): ___________________</td>
+            </tr>
+        </table>
+        
+        <!-- Ethical Considerations Section -->
+        <div class="section-title">Ethical Considerations:</div>
+        <table>
+            <tr>
+                <th>Name the AI tools and/or applications used:</th>
+                <td class="clickable" data-text="AI tools for ethical considerations">__________________________</td>
+            </tr>
+            <tr>
+                <th>Specific use:</th>
+                <td class="clickable" data-text="AI used for anonymizing data">AI was used to anonymize data for privacy protection.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="AI systems ensuring data integrity and minimizing human bias">AI systems were employed to ensure data integrity and minimize human bias.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="AI-enhanced encryption technologies for data privacy">Data privacy and confidentiality were ensured through AI-enhanced encryption technologies.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="clickable" data-text="Other AI ethical consideration methods">Other (please specify): ___________________</td>
+            </tr>
+        </table>
+        
+        <!-- Researcher Acknowledgment -->
+        <div class="signature-section">
+            <p><strong>Researcher Acknowledgment:</strong> I/we confirm that the use of AI tools, as indicated above, was implemented with full consideration of ethical standards and with the intention to enhance research quality. Any potential biases or limitations related to AI use have been transparently addressed in the study’s methodology and discussion.</p>
+            
+            <div class="signature-line">
+                <p>Researcher’s Signature over Printed Name</p>
+                <p>__________________________________</p>
+            </div>
+            <div class="signature-line">
+                <p>Researcher’s Signature over Printed Name</p>
+                <p>__________________________________</p>
+            </div>
+            <div class="signature-line">
+                <p>Researcher’s Signature over Printed Name</p>
+                <p>__________________________________</p>
+            </div>
+            <p>Date: _________________</p>
+        </div>
+    </div>
+    
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+        
+        // Get all clickable elements
+        const clickableElements = document.querySelectorAll('.clickable');
+        
+        // Add click event listener to each clickable element
+        clickableElements.forEach(element => {
+            element.addEventListener('click', function() {
+                // Show image
+                showModal();
+                
+                // Animate element
+                this.classList.add('animate-color');
+                setTimeout(() => {
+                    this.classList.remove('animate-color');
+                }, 2000);
+                
+                // Speak text
+                if (this.dataset.text) {
+                    speakText(this.dataset.text);
+                }
+            });
+        });
+        
+        // Modal functionality
+        const modal = document.getElementById('imageModal');
+        const modalImg = document.getElementById('modalImage');
+        const closeBtn = document.querySelector('.close');
+        
+        function showModal() {
+            modal.style.display = 'flex';
+            modalImg.src = `https://picsum.photos/seed/${Math.random().toString(36).substring(7)}/800/600.jpg`;
+        }
+        
+        function hideModal() {
+            modal.style.display = 'none';
+        }
+        
+        closeBtn.onclick = hideModal;
+        modal.onclick = function(event) {
+            if (event.target === modal) {
+                hideModal();
+            }
+        };
+        
+        // Text-to-speech function
+        function speakText(text) {
+            if (synth.speaking) {
+                synth.cancel(); // Cancel previous speech
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.rate = 0.9; // Slightly slower for better understanding
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            // Try different voices if available
+            const voices = synth.getVoices();
+            if (voices.length > 0) {
+                utterance.voice = voices.find(voice => voice.name.includes('Google') || voice.name.includes('Microsoft'));
+            }
+            
+            synth.speak(utterance);
+        }
+        
+        // Load voices after page loads
+        window.onload = () => {
+            if (speechSynthesis.onvoiceschanged !== undefined) {
+                speechSynthesis.onvoiceschanged = () => {};
+            }
+        };
+    </script>
+</body>
+</html>
